@@ -1,0 +1,55 @@
+/* flexboxfroggy para practicar */
+.padre{ /*en flex o items flexiblea*/
+    background-color: yellow;
+    padding: 10px;
+    display: flex;
+    /*flex-direction: row-reverse; /* en columna y en lineas*/
+    /*flex-direction: column-reverse;*/  /* Cambia a columna, fila, arriba, abajo */
+    height: 500px;
+    flex-direction: column;
+    flex-wrap: wrap; /* Permite que los elementos salten a la siguiente fila */
+    justify-content: center; /* Alinea al medio, derecha, hizqierda, su horizontal va al centro */
+    /*justify-content: space-around;*/ /* Espacio entre los elementos,araund es alrededor de la caja */
+    align-items: center;
+}
+.flex{
+    color: blue;
+
+}
+.padre .caja{
+    background-color: blue;
+    margin: 5px;
+    padding: 5px;
+
+    width:50px;
+    height: 50px;
+}
+*{margin: 10px;}
+.padre-grid{ /*grillas*/
+    display: grid;
+    background-color: greenyellow;
+    padding: 10px;
+    font-size: 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr; /* columnas */
+    grid-template-rows: 1fr  1fr 2fr 1fr; /* filas */
+
+
+}
+.padre-grid .A{
+    /*grid-column: 1 / 3; /* ocupa dos columnas */
+    /*grid-row: 1 / 3; /* ocupa dos filas */
+    grid-column: 1 / 3;
+    color: blue;
+}
+.padre-grid .B{
+    background-color: palevioletred;
+    grid-column: 1 /4;
+}
+.padre-grid .C{
+    background-color: palevioletred;
+}
+.padre-grid .D{
+    background-color: palevioletred;
+    grid-column: 1 / 4;
+}
